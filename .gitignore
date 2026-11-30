@@ -221,3 +221,40 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+
+# =====================================
+# PROJECT-SPECIFIC EXCLUSIONS
+# =====================================
+
+# Raw electricity market and NIWA datasets
+data/raw/
+data/processed/
+
+# Raw data files
+*.csv
+*.xlsx
+*.xls
+*.zip
+
+# Jupyter Notebook temporary files
+.ipynb_checkpoints/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local configuration and secrets
+.env
+.env.*
+
+# Temporary output files
+*.log
+*.tmp
+
