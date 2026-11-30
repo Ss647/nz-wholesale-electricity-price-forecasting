@@ -8,6 +8,11 @@ This project investigates how machine learning can be used to forecast wholesale
 
 The project compares different machine learning algorithms and feature configurations to understand which variables contribute to predictive performance and how forecasting accuracy varies between regions.
 
+**Study period:** 1 November 2022 – 31 October 2026  
+**Geographic coverage:** Five New Zealand electricity pricing regions  
+**Forecast horizon:** 30 minutes ahead  
+**Data frequency:** Half-hourly electricity market data and hourly weather observations
+
 ## Business Problem
 
 Electricity price volatility creates uncertainty for electricity consumers, generators and other market participants.
